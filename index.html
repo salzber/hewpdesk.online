@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Printer Support</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-white text-gray-900 font-sans">
+
+  <!-- Top Navbar -->
+  <header class="border-b">
+    <div class="max-w-7xl mx-auto flex justify-between items-center py-3 px-4">
+      <!-- Left: Logo -->
+      <div class="flex items-center space-x-3">
+        <img src="https://storage.googleapis.com/a1aa/image/d5c27842-5f28-4f1b-0df9-1ad19c57b756.jpg" alt="Printer Logo" class="w-10">
+      </div>
+
+      <!-- Right: Search + Call + Toggle -->
+      <div class="flex items-center space-x-4">
+        <!-- Search (desktop only) -->
+        <form class="relative hidden sm:block">
+          <input type="text" placeholder="Search for printer help..."
+            class="border rounded-full px-3 py-1 text-sm focus:ring-2 focus:ring-blue-600">
+          <button type="submit" class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+
+        <!-- Call button -->
+        <a onclick="callNow()"
+          class="hidden md:inline-block border px-4 py-1 cursor-pointer text-md font-semibold rounded bg-blue-600 text-white hover:bg-blue-500">
+          +1-855-521-6243
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden text-gray-700 text-2xl focus:outline-none">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-50 border-t">
+      <ul class="flex flex-col space-y-3 py-4 px-6 text-gray-700 text-sm font-medium">
+        <li class="border-t pt-3">
+          <a onclick="callNow()" class="block font-semibold text-blue-600">
+            <i class="fas fa-phone-alt mr-1 rotate-90"></i> +1-855-521-6243
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero / Banner Section -->
+  <section class="relative max-w-7xl mx-auto px-4 py-16 text-center text-white overflow-hidden">
+    <div class="absolute inset-0 bg-[url('https://www.livemint.com/lm-img/img/2025/07/07/600x338/compact_size_printers_1751894056573_1751894066879.png')] bg-cover bg-center"></div>
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <div class="relative z-10">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2">Instant Printer Assistance</h2>
+      <p class="mb-4 text-gray-200">Printer not working? Our experts are available to help you right away.</p>
+      <a onclick="callNow()"
+        class="inline-block mt-4 px-6 py-3 bg-blue-600 text-white font-semibold rounded-full shadow hover:bg-blue-700 transition">
+        📞 Call Now +1-855-521-6243
+      </a>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="max-w-7xl mx-auto px-4 py-8">
+    <h1 class="text-2xl font-semibold mb-6">Printer Support Services</h1>
+
+    <!-- Quick Actions -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
+      <a href="#" class="flex flex-col items-center justify-center border rounded-lg p-4 hover:shadow">
+        <i class="fas fa-download text-blue-600 text-2xl mb-2"></i>
+        <span class="text-sm">Download Drivers</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center border rounded-lg p-4 hover:shadow">
+        <i class="fas fa-shield-alt text-blue-600 text-2xl mb-2"></i>
+        <span class="text-sm">Check Warranty</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center border rounded-lg p-4 hover:shadow">
+        <i class="fas fa-headset text-blue-600 text-2xl mb-2"></i>
+        <span class="text-sm">Contact Support</span>
+      </a>
+      <a href="#" class="flex flex-col items-center justify-center border rounded-lg p-4 hover:shadow">
+        <i class="fas fa-robot text-blue-600 text-2xl mb-2"></i>
+        <span class="text-sm">AI Chat Assistant</span>
+      </a>
+    </div>
+
+    <!-- Mid Banner -->
+    <div class="bg-gradient-to-r from-blue-600 to-blue-700 text-white text-center py-8 rounded-lg shadow-lg mb-10">
+      <h3 class="text-xl font-bold mb-2">Need Immediate Help?</h3>
+      <p class="text-blue-100 mb-4">Call our 24/7 helpline and get connected to a printer expert instantly.</p>
+      <a onclick="callNow()"
+        class="inline-block px-8 py-3 bg-white text-blue-700 font-semibold rounded-full shadow hover:bg-gray-100 transition">
+        📞 Call Now: +1-855-521-6243
+      </a>
+    </div>
+
+    <!-- Printer Setup -->
+    <div class="grid md:grid-cols-2 gap-8 items-center mb-10">
+      <img
+        src="https://store.hp.com/app/assets/images/uploads/prod/what-is-the-best-all-in-one-printer-for-home-use-hero1532372411856.jpg"
+        alt="Printer Setup" class="rounded shadow">
+      <div class="bg-gray-100 h-full p-3 mb-3">
+        <h2 class="text-lg font-semibold mb-2">Printer Setup Guide</h2>
+        <p class="text-sm text-gray-600 mb-3">Learn step-by-step how to install, configure, and connect your printer.</p>
+        <a onclick="callNow()" class="px-4 py-2 bg-blue-600 text-white rounded text-sm hover:bg-blue-700">Get Help</a>
+      </div>
+    </div>
+
+    <!-- Troubleshooting Section -->
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+      <div class="border rounded-lg p-6 hover:shadow">
+        <h3 class="text-blue-600 font-semibold mb-2">Windows 11 Compatibility</h3>
+        <p class="text-sm text-gray-600 mb-3">Having printing or scanning problems after upgrading? We can fix it.</p>
+        <a onclick="callNow()" class="px-4 py-2 bg-blue-600 text-white rounded text-sm hover:bg-blue-700">Fix Now</a>
+      </div>
+      <div class="border rounded-lg p-6 hover:shadow">
+        <h3 class="font-semibold mb-2">Print, Scan & Fax Help</h3>
+        <p class="text-sm text-gray-600 mb-3">Get complete guidance on using your printer for all key functions.</p>
+        <a onclick="callNow()" class="px-4 py-2 bg-blue-600 text-white rounded text-sm hover:bg-blue-700">Learn More</a>
+      </div>
+      <div class="border rounded-lg p-6 hover:shadow">
+        <h3 class="font-semibold mb-2">Printer Offline or Jammed</h3>
+        <p class="text-sm text-gray-600 mb-3">Resolve stuck queue or offline issues with our step-by-step guide.</p>
+        <a onclick="callNow()" class="px-4 py-2 bg-blue-600 text-white rounded text-sm hover:bg-blue-700">Get Help</a>
+      </div>
+    </div>
+
+    <!-- Call Now -->
+    <div class="text-center mb-12">
+      <a onclick="callNow()"
+        class="inline-flex items-center px-8 py-3 bg-green-600 text-white font-semibold text-lg rounded-full shadow hover:bg-green-700 transition">
+        <i class="fas fa-phone-alt mr-2 rotate-90"></i> Call Now: +1-855-521-6243
+      </a>
+      <p class="text-xs text-gray-500 mt-2">Available 24/7 • Instant Printer Support</p>
+    </div>
+
+    <!-- Identify Printer -->
+    <div class="bg-gray-50 border rounded-lg p-6 mb-12">
+      <h3 class="font-semibold mb-3">Identify Your Printer</h3>
+      <form class="flex space-x-3">
+        <input type="text" placeholder="Enter serial number, product number, or model name"
+          class="flex-grow border rounded px-3 py-2 text-sm">
+        <button class="px-4 py-2 bg-blue-600 text-white text-sm rounded hover:bg-blue-700">Submit</button>
+      </form>
+      <p class="text-xs text-gray-500 mt-3">Or let our system automatically detect your printer.</p>
+    </div>
+
+    <!-- Diagnostic Tools -->
+    <div
+      class="bg-blue-50 border rounded-lg flex flex-col md:flex-row items-center md:justify-between p-6 space-y-4 md:space-y-0 md:space-x-6">
+      <div class="text-center md:text-left">
+        <h3 class="font-semibold text-lg">Facing Printer Problems?</h3>
+        <p class="text-sm text-gray-600">Use our diagnostic tools to quickly fix common printer errors.</p>
+      </div>
+      <a onclick="callNow()"
+        class="inline-flex items-center justify-center px-6 py-3 bg-green-600 text-white font-semibold text-base rounded-full shadow hover:bg-green-700 transition w-full sm:w-auto">
+        <i class="fas fa-phone-alt mr-2 rotate-90"></i> Call Now: +1-855-521-6243
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer Disclaimer -->
+  <footer class="bg-black text-gray-400 text-xs">
+    <div class="max-w-7xl mx-auto px-4 py-8 text-center space-y-4">
+      <h4 class="text-white font-semibold text-sm">Disclaimer</h4>
+      <p class="max-w-3xl mx-auto leading-relaxed">
+        We are an independent third-party service provider for printer-related technical support.
+        All product names, trademarks, and logos are the property of their respective owners.
+        We are not affiliated with any printer manufacturer. Official support may also be
+        available free of cost from the brand’s own website.
+      </p>
+      <p>© 2025 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+      menuBtn.innerHTML = mobileMenu.classList.contains("hidden")
+        ? '<i class="fas fa-bars"></i>'
+        : '<i class="fas fa-times"></i>';
+    });
+
+    function callNow() {
+      window.location.href = 'tel:+1-855-521-6243';
+    }
+  </script>
+
+</body>
+</html>
+
